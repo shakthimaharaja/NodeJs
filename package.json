@@ -1,0 +1,21 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "nodejs practice session",
+  "homepage": "https://github.com/shakthimaharaja/NodeJs#readme",
+  "bugs": {
+    "url": "https://github.com/shakthimaharaja/NodeJs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shakthimaharaja/NodeJs.git"
+  },
+  "license": "ISC",
+  "author": "maharaja",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
